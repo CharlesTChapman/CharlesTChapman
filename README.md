@@ -20,7 +20,7 @@ $ cat /etc/charles.conf
 NAME        = "Charles"
 LOCATION    = "Boston, MA / Santa Fe, NM"
 SCHOOL      = "Northeastern University — Khoury College of Computer Sciences"
-PURSUING = "B.S. Cybersecurity, Cyber Operations Concentration (Expected Graduation 2029)"
+PURSUING    = "B.S. Cybersecurity, Cyber Operations Concentration (Expected Graduation 2029)"
 FOCUS       = ["Offensive Security", "Exploit Development", "Vulnerability Research"]
 ```
 
