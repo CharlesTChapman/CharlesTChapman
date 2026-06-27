@@ -17,7 +17,7 @@
 ```bash
 $ cat /etc/charles.conf
 
-NAME        = "Charles"
+NAME        = "Charles Chapman"
 LOCATION    = "Boston, MA / Santa Fe, NM"
 SCHOOL      = "Northeastern University — Khoury College of Computer Sciences"
 PURSUING    = "B.S. Cybersecurity, Cyber Operations Concentration (Expected Graduation 2029)"
@@ -31,7 +31,7 @@ I'm a cybersecurity student at Northeastern with a concentration in cyber operat
 ## `$ ls -la ~/projects`
 
 ### [CTF Writeups](https://github.com/CharlesTChapman/ctf-writeups)
-> *Documented exploitation chains across web, binary, and Linux privesc*
+> *Documented exploitation chains across web, binary, and Linux*
 
 Running collection of CTF solutions with full methodology. Covers XSS, SQLi, buffer overflows with shellcode/NOP sleds, and Linux privilege escalation.
 
@@ -40,7 +40,7 @@ Running collection of CTF solutions with full methodology. Covers XSS, SQLi, buf
 ---
 
 ### Cowrie Honeypot + Analytics Dashboard
-> *SSH/Telnet deception infrastructure with real-time attack telemetry*
+> *SSH/Telnet deception infrastructure with real-time attack dashboard*
 
 Deployed Cowrie honeypot on a DigitalOcean VPS surfacing live attack data through a custom **React** dashboard. Logs attacker sessions, command sequences, and credential attempts, then visualizes trends over time.
 
