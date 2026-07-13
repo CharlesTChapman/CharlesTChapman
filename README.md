@@ -33,9 +33,9 @@ I'm a cybersecurity student at Northeastern with a concentration in cyber operat
 ### [CTF Writeups](https://github.com/CharlesTChapman/ctf-writeups)
 > *Documented exploitation chains across web, binary, and Linux*
 
-Running collection of CTF solutions with full methodology. Covers XSS, SQLi, buffer overflows with shellcode/NOP sleds, and Linux privilege escalation.
+Running collection of CTF solutions with full methodology.
 
-`x86 ASM` `GDB` `pwntools` `Burp Suite` `Python` `Linux`
+`x86 ASM` `GDB` `pwntools` `Python` `Linux` `Ghidra`
 
 ---
 
