@@ -21,6 +21,7 @@ NAME        = "Charles Chapman"
 LOCATION    = "Boston, MA / Santa Fe, NM"
 SCHOOL      = "Northeastern University — Khoury College of Computer Sciences"
 PURSUING    = "B.S. Cybersecurity, Cyber Operations Concentration (Expected Graduation 2029)"
+CERTS       = ["CompTIA Security+"]
 FOCUS       = ["Offensive Security", "Exploit Development", "Vulnerability Research"]
 ```
 
