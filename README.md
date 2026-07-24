@@ -36,7 +36,7 @@ I'm a cybersecurity student at Northeastern with a concentration in cyber operat
 
 Running collection of CTF solutions with full methodology.
 
-`x86 ASM` `GDB` `pwntools` `Python` `Linux` `Ghidra`
+`x86 ASM` `GDB` `pwntools` `Python` `Linux` `Ghidra` `Wireshark`
 
 ---
 
@@ -72,7 +72,7 @@ Full-stack university recommendation and analytics platform built on Eurostat CO
 ```bash
 LANGUAGES     = ["Python", "C", "Bash", "Java", "SQL"]
 OFFENSIVE     = ["Buffer Overflows", "Web Vulns (XSS/SQLi)"]
-TOOLS         = ["GDB", "pwntools", "Burp Suite", "pwndbg", "nmap"]
+TOOLS         = ["GDB", "pwntools", "Burp Suite", "pwndbg", "nmap", "Wireshark"]
 INFRA         = ["Linux", "Windows", "Docker", "VirtualBox", "WireGuard", "VPN", "DNS", "DigitalOcean VPS"]
 WEB           = ["React", "REST APIs", "MySQL", "Streamlit"]
 ```
